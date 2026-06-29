@@ -1,0 +1,18 @@
+import { NavLink } from "react-router-dom";
+
+const Header = () => {
+  return (
+    <header className="bg-blue-600 p-5">
+      <nav className="flex gap-6 justify-center">
+        <NavLink className="text-white hover:underline" to="/">
+          Home
+        </NavLink>
+        <NavLink className="text-white hover:underline" to="/products">
+          Products
+        </NavLink>
+      </nav>
+    </header>
+  );
+}
+
+export default Header;
